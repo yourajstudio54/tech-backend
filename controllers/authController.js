@@ -6,7 +6,7 @@ import emailApi from "../config/brevo.js"; // ✅ Import configured Brevo client
 import { generateToken } from "../config/jwt.js";
 dotenv.config();
 
-let otpStore = {}; // Temporary in-memory OTP store
+let otpStore = {}; // Tem in-memory OTP store
 
 // ================================
 // SEND REGISTRATION OTP
